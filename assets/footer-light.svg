@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 120" width="1280" height="120" role="img" aria-label="Contacter ManuelD-Aho par email">
+  <title>PaulFolio — Contact</title>
+  <defs>
+    <clipPath id="footer-clip">
+      <rect x="0" y="0" width="1280" height="120" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footer-clip)">
+    <rect width="1280" height="120" fill="#F3F0EA"/>
+    <!-- Official horizontal lockup (clearspace >= 1x cap height) -->
+    <g transform="translate(48 43) scale(0.34)" fill="#121212" fill-rule="evenodd">
+      <path d="M0 0H36A32 32 0 0 1 36 64H24V100H0Z M24 22H36A10 10 0 0 1 36 42H24ZM76 100L108 0H134L166 100H140L134.2 82H107.8L102 100Z M113.5 64L121 41L128.5 64ZM174 0H198V65A11 11 0 0 0 220 65V0H244V65A35 35 0 0 1 174 65ZM252 0H276V76H308V100H252ZM316 0H334L322 40H316ZM350 0H412V22H374V38H406V60H374V100H350ZM459 0H459A39 39 0 0 1 498 39V61A39 39 0 0 1 459 100H459A39 39 0 0 1 420 61V39A39 39 0 0 1 459 0ZM459 22H459A13 13 0 0 1 472 35V65A13 13 0 0 1 459 78H459A13 13 0 0 1 446 65V35A13 13 0 0 1 459 22ZM506 0H530V76H648V100H506ZM538 0H562V68H538ZM604 0H614A34 34 0 0 1 648 34V34A34 34 0 0 1 614 68H604A34 34 0 0 1 570 34V34A34 34 0 0 1 604 0ZM608 22H610A12 12 0 0 1 622 34V34A12 12 0 0 1 610 46H608A12 12 0 0 1 596 34V34A12 12 0 0 1 608 22Z"/>
+    </g>
+    <line x1="312" y1="30" x2="312" y2="90" stroke="#D4CFC5" stroke-width="1"/>
+    <text x="348" y="52" font-family="'Archivo', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#121212">Disponible pour échanger sur vos projets et opportunités.</text>
+    <text x="348" y="79" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="13" font-weight="400" fill="#59524F">ahoemmanuel30@gmail.com  ·  github.com/ManuelD-Aho</text>
+    <!-- Primary Signal Vermillon CTA button (WCAG AA contrast verified) -->
+    <rect x="1032" y="36" width="208" height="48" rx="7" fill="#D73609"/>
+    <text x="1136" y="65" text-anchor="middle" font-family="'Archivo', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Me contacter  →</text>
+    <rect x="0" y="114" width="1280" height="6" fill="#FF4B1F"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="119" rx="10" fill="none" stroke="#D4CFC5" stroke-width="1"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="PaulFolio — ManuelD-Aho, Développeur Full-Stack et Mobile">
+  <title>PaulFolio — ManuelD-Aho · Le travail d&apos;abord.</title>
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="1280" height="360" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#hero-clip)">
+    <rect width="1280" height="360" fill="#F3F0EA"/>
+    <!-- Architectural cropped PF monogram (official PaulFolio banner motif) -->
+    <g transform="translate(1078 -56) scale(2.22)" fill="#FF4B1F" fill-rule="evenodd">
+      <path d="M0 0H36A32 32 0 0 1 36 64H24V212H0Z M24 22H36A10 10 0 0 1 36 42H24ZM36 112H98V134H60V150H92V172H60V212H36Z"/>
+    </g>
+    <!-- Official stacked PAUL'FOLIO logo (clearspace >= 1x cap height on all sides) -->
+    <g transform="translate(72 112) scale(0.62)" fill="#121212" fill-rule="evenodd">
+      <path d="M0 0H36A32 32 0 0 1 36 64H24V212H0Z M24 22H36A10 10 0 0 1 36 42H24ZM76 100L108 0H134L166 100H140L134.2 82H107.8L102 100Z M113.5 64L121 41L128.5 64ZM174 0H198V65A11 11 0 0 0 220 65V0H244V65A35 35 0 0 1 174 65ZM252 0H276V76H308V100H252ZM316 0H334L322 40H316ZM36 112H98V134H60V150H92V172H60V212H36ZM145 112H145A39 39 0 0 1 184 151V173A39 39 0 0 1 145 212H145A39 39 0 0 1 106 173V151A39 39 0 0 1 145 112ZM145 134H145A13 13 0 0 1 158 147V177A13 13 0 0 1 145 190H145A13 13 0 0 1 132 177V147A13 13 0 0 1 145 134ZM192 112H216V188H334V212H192ZM224 112H248V180H224ZM290 112H300A34 34 0 0 1 334 146V146A34 34 0 0 1 300 180H290A34 34 0 0 1 256 146V146A34 34 0 0 1 290 112ZM294 134H296A12 12 0 0 1 308 146V146A12 12 0 0 1 296 158H294A12 12 0 0 1 282 146V146A12 12 0 0 1 294 134Z"/>
+    </g>
+    <!-- Vertical architectural grid rule -->
+    <line x1="354" y1="54" x2="354" y2="306" stroke="#D4CFC5" stroke-width="1"/>
+    <!-- Eyebrow index matching brand guidelines -->
+    <text x="400" y="76" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.12em" fill="#D73609">→</text>
+    <text x="424" y="76" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="0.12em" fill="#59524F">[ 0.0 ]  MANUELD-AHO · PORTFOLIO &amp; INGÉNIERIE</text>
+    <!-- Primary headline -->
+    <text x="400" y="150" font-family="'Archivo', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-0.025em" fill="#121212">Le travail d&apos;abord.</text>
+    <!-- Role & subtitle -->
+    <text x="400" y="194" font-family="'Archivo', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" font-weight="600" fill="#121212">Développeur Full-Stack &amp; Mobile — Web, Android, Flutter &amp; Cloud</text>
+    <text x="400" y="226" font-family="'Archivo', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#59524F">Des projets construits à la main, du premier trait à la mise en ligne.</text>
+    <!-- Verified core stack strip -->
+    <rect x="400" y="274" width="174" height="32" rx="4" fill="#FFFFFF" stroke="#D4CFC5" stroke-width="1"/><text x="487.0" y="294" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#121212">TYPESCRIPT · NEXT.JS</text><rect x="586" y="274" width="152" height="32" rx="4" fill="#FFFFFF" stroke="#D4CFC5" stroke-width="1"/><text x="662.0" y="294" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#121212">KOTLIN · COMPOSE</text><rect x="750" y="274" width="134" height="32" rx="4" fill="#FFFFFF" stroke="#D4CFC5" stroke-width="1"/><text x="817.0" y="294" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#121212">FLUTTER · DART</text><rect x="896" y="274" width="126" height="32" rx="4" fill="#FFFFFF" stroke="#D4CFC5" stroke-width="1"/><text x="959.0" y="294" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#121212">JAVA · SPRING</text>
+    <!-- Official Signal Vermillon baseline stripe -->
+    <rect x="0" y="352" width="1280" height="8" fill="#FF4B1F"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="10" fill="none" stroke="#D4CFC5" stroke-width="1"/>
+</svg>
