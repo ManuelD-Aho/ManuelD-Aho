@@ -37,11 +37,14 @@ Je suis **ManuelD-Aho** (`PaulFolio`), développeur **Full-Stack & Mobile**. Je 
 <br/>
 
 <a id="projets-phares"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-01-projets-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-01-projets-light.svg">
-  <img alt="01 — Projets phares" src="./assets/sec-01-projets-light.svg" width="100%">
-</picture>
+
+<div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-01-projets-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-01-projets-light.svg">
+    <img alt="01 — Projets phares" src="./assets/sec-01-projets-light.svg" width="100%">
+  </picture>
+</div>
 
 <br/>
 
@@ -129,11 +132,14 @@ Je suis **ManuelD-Aho** (`PaulFolio`), développeur **Full-Stack & Mobile**. Je 
 <br/>
 
 <a id="depots-publics"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-02-publics-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-02-publics-light.svg">
-  <img alt="02 — Dépôts publics explorables" src="./assets/sec-02-publics-light.svg" width="100%">
-</picture>
+
+<div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-02-publics-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-02-publics-light.svg">
+    <img alt="02 — Dépôts publics explorables" src="./assets/sec-02-publics-light.svg" width="100%">
+  </picture>
+</div>
 
 <br/>
 
@@ -147,11 +153,14 @@ Je suis **ManuelD-Aho** (`PaulFolio`), développeur **Full-Stack & Mobile**. Je 
 <br/>
 
 <a id="stack-et-ingenierie"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-03-stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-03-stack-light.svg">
-  <img alt="03 — Stack et disciplines d'ingénierie" src="./assets/sec-03-stack-light.svg" width="100%">
-</picture>
+
+<div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-03-stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-03-stack-light.svg">
+    <img alt="03 — Stack et disciplines d'ingénierie" src="./assets/sec-03-stack-light.svg" width="100%">
+  </picture>
+</div>
 
 <br/>
 
@@ -165,11 +174,14 @@ Je suis **ManuelD-Aho** (`PaulFolio`), développeur **Full-Stack & Mobile**. Je 
 <br/>
 
 <a id="contact"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-04-approche-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sec-04-approche-light.svg">
-  <img alt="04 — Principes et contact" src="./assets/sec-04-approche-light.svg" width="100%">
-</picture>
+
+<div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-04-approche-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-04-approche-light.svg">
+    <img alt="04 — Principes et contact" src="./assets/sec-04-approche-light.svg" width="100%">
+  </picture>
+</div>
 
 <br/>
 
